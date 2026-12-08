@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3ede7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.automata {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 340px;
+}
+
+h1 {
+    text-align: center;
+    color: #4a2c2a;
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.szekcio {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.gomb-csoport {
+    display: flex;
+    gap: 8px;
+}
+
+button {
+    flex: 1;
+    padding: 10px 6px;
+    border: 1px solid #8b5a2b;
+    background-color: #fff8f0;
+    color: #4a2c2a;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #e6d2be;
+}
+
+.fizetes-gomb {
+    width: 100%;
+    background-color: #4a2c2a;
+    color: white;
+    font-size: 16px;
+    padding: 12px;
+    margin-top: 8px;
+}
+
+.fizetes-gomb:hover {
+    background-color: #6b423f;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.kijelzo {
+    background-color: #222;
+    color: #4af626;
+    font-family: monospace;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.kijelzo p {
+    margin: 6px 0;
+}
+
+.kijelzo hr {
+    border: none;
+    border-top: 1px solid #444;
+    margin: 10px 0;
+}

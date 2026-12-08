@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Kávéautomata_1</title>
+</head>
+<body>
+    <div class="automata">
+        <h1>Okos Kávéautomata</h1>
+
+        <div class="szekcio">
+            <label>1. Válassz italt:</label>
+            <div class="gomb-csoport">
+                <button type="button" id="btn-k1">Espresso<br>(450 Ft)</button>
+                <button type="button" id="btn-k2">Cappuccino<br>(650 Ft)</button>
+                <button type="button" id="btn-t1">Zöld tea<br>(400 Ft)</button>
+            </div>
+        </div>
+
+        <div class="szekcio">
+            <label>2. Válassz méretet:</label>
+            <div class="gomb-csoport">
+                <button type="button" id="btn-s">S (Kicsi)<br>+0 Ft</button>
+                <button type="button" id="btn-m">M (Közepes)<br>+150 Ft</button>
+                <button type="button" id="btn-l">L (Nagy)<br>+300 Ft</button>
+            </div>
+        </div>
+
+        <div class="szekcio">
+            <label for="egyenleg-input">3. Bedobott összeg (Ft):</label>
+            <input type="number" id="egyenleg-input" placeholder="Pl. 1000" min="0" step="50">
+            <button type="button" class="fizetes-gomb" id="btn-fizetes">Fizetés / Készítés</button>
+        </div>
+
+        <div class="kijelzo">
+            <p>Választott ital: <span id="kijelzo-ital">-</span></p>
+            <p>Méret: <span id="kijelzo-meret">-</span></p>
+            <p>Fizetendő ár: <span id="kijelzo-ar">0</span> Ft</p>
+            <hr>
+            <p id="kijelzo-statusz">Várakozás a választásra...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="kave_2.js"></script>
+</body>
+</html>
